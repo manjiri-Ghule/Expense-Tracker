@@ -1,0 +1,16 @@
+food - 500.0
+dress,1200.0,Food,2026-04-15
+dress,5000.0,Food,2026-04-15
+travel,3000.0,Food,2026-04-15
+juice,100.0,Food,2026-04-15
+juice,200.0,Food,2026-04-15
+dress,2000.0,Food,2026-04-15
+home,2000.0,Food,2026-04-15
+coffee,500.0,Food,2026-04-15
+meetup,1500.0,Food,2026-04-15
+rent,15000.0,Food,2026-04-15
+market for grocery,12000.0,Food,2026-04-20
+movie night,1200.0,Food,Tue 21 Apr 2026 01-13-13
+movie night,1200.0,Food,Tue 21 Apr 2026 15-49-50
+Trpi to manali,8000.0,Food,Tue 21 Apr 2026 15-51-34
+Travel to Pune,900.0,Food,Tue 21 Apr 2026 15-52-29

@@ -1,0 +1,4 @@
+trip to manali,12000.0,2026-04-20
+car,1000000.0,2026-04-21
+go carting,4000.0,Tue 21 Apr 2026 01-14-44
+D-Mart Shopping,7000.0,Tue 21 Apr 2026 19-24-58

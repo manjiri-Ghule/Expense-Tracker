@@ -1,0 +1,11 @@
+----- Student Report -----
+RollNo   Name   Total   Percentage   Grade
+102   mahi   297   74.25   B
+103   jiva   228   76.0   B
+111   adi   294   98.0   A
+112   meghana   119   39.666666666666664   C
+113   saket   69   23.0   Fail
+114   Nitya   261   87.0   A
+115   bhavik   261   87.0   A
+1   sanika   215   71.66666666666667   B
+101   Raj Wanshi   321   80.25   B

@@ -1,0 +1,4 @@
+101,Java Fundamental,James Gosling,Available
+102,Python,hary,Available
+103,Spring Boot,Ajex,Available
+104,CSS,Rathore,Available

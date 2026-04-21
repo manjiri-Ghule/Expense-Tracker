@@ -1,0 +1,16 @@
+Id - 11, Name - manjiri, Marks - 900Id - 12, Name - Ankush, Marks - 100Id - 11, Name - we, Marks - 900
+Id - 23, Name - kdj, Marks - 9
+1,mani,1000
+8,mn,90
+32,vedh,1988
+23,mnb,90
+101,Trisha,98
+102,Manjiri,85
+111,Rina,70
+112,Sanika,89
+101,Manjiri,86
+102,Ved,70
+101,Manjiri,89
+102,Ankush,90
+111,Shina,91
+112,Ankit,85
